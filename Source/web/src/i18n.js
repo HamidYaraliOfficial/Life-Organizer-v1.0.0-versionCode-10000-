@@ -1,0 +1,82 @@
+export const T = {
+  fa: {
+    app: 'سازمان‌دهنده زندگی', tagline: 'برنامه‌ریزی • سازمان‌دهی • موفقیت',
+    loading: 'در حال بارگذاری…',
+    home: 'خانه', calendar: 'تقویم', goals: 'اهداف', diary: 'خاطرات', more: 'بیشتر',
+    habits: 'عادت‌ها', shop: 'فهرست خرید', homem: 'مدیریت خانه', family: 'خانواده', settings: 'تنظیمات', about: 'درباره',
+    g_morning: 'صبح بخیر', g_afternoon: 'ظهر بخیر', g_evening: 'عصر بخیر', g_night: 'شب بخیر',
+    stay: 'منظم بمان، بهره‌ور بمان', overview: 'مرور امروز', tasks_done: '{a} از {b} کار انجام شد', no_tasks: 'برای امروز کاری ثبت نشده است',
+    quick: 'دسترسی سریع', today_list: 'امروز', empty_today: 'یک رویداد، عادت یا کار خانه اضافه کنید تا اینجا ببینید.',
+    add: 'افزودن', save: 'ذخیره', cancel: 'انصراف', delete: 'حذف', edit: 'ویرایش', yes: 'بله، حذف شود', close: 'بستن',
+    title: 'عنوان', note: 'یادداشت', date: 'تاریخ', time: 'ساعت', who: 'برای', nobody: 'همه / بدون انتخاب', required: 'عنوان را وارد کنید.',
+    events_on: 'رویدادهای {d}', no_events: 'رویدادی برای این روز نیست.', add_event: 'رویداد جدید', edit_event: 'ویرایش رویداد', go_today: 'امروز',
+    new_habit: 'عادت جدید', edit_habit: 'ویرایش عادت', streak: 'روز پیاپی', week: 'این هفته', habits_today: 'امروز {a} از {b}', no_habits: 'هنوز عادتی نساخته‌اید. با یک عادت کوچک شروع کنید.',
+    item_ph: 'چه چیزی باید بخرید؟', all: 'همه', groceries: 'خواروبار', household: 'لوازم خانه', other: 'سایر', clear_done: 'پاک‌کردن خریدشده‌ها',
+    shop_count: '{a} از {b} خریداری شد', no_items: 'فهرست خالی است. اولین مورد را بنویسید.',
+    my_home: 'خانهٔ من', chores: 'کارهای خانه', quick_actions: 'افزودن سریع', no_chores: 'کاری ثبت نشده. از افزودن سریع استفاده کنید.',
+    c_clean: 'نظافت خانه', c_laundry: 'لباس‌شویی', c_bills: 'پرداخت قبض‌ها', c_maint: 'تعمیر و نگهداری',
+    once: 'یک‌بار', daily: 'روزانه', weekly: 'هفتگی', monthly: 'ماهانه', repeat: 'تکرار', due: 'در انتظار', done: 'انجام شد', added: 'اضافه شد', already: 'قبلاً اضافه شده است',
+    new_chore: 'کار جدید', edit_chore: 'ویرایش کار',
+    my_goals: 'اهداف من', goals_of: '{a} از {b} هدف کامل شد', new_goal: 'هدف جدید', edit_goal: 'ویرایش هدف', progress: 'پیشرفت', deadline: 'مهلت (اختیاری)', no_goals: 'هدف بزرگ‌تان را بنویسید و پیشرفتش را دنبال کنید.',
+    my_diary: 'دفتر خاطرات من', search: 'جست‌وجو', new_entry: 'یادداشت جدید', edit_entry: 'ویرایش یادداشت', mood: 'حال و هوا', write_here: 'امروز چه گذشت؟', no_entries: 'هنوز یادداشتی ننوشته‌اید.', no_match: 'موردی پیدا نشد.',
+    members: 'اعضای خانواده', fam_cal: 'تقویم خانواده', next14: 'در ۱۴ روز آینده', new_member: 'عضو جدید', edit_member: 'ویرایش عضو', name: 'نام', role: 'نقش (مثلاً همسر)', add_fam_event: 'رویداد خانوادگی', no_fam_events: 'رویداد خانوادگی در پیش نیست.',
+    your_name: 'نام شما', language: 'زبان', theme: 'پوسته', t_system: 'خودکار', t_light: 'روشن', t_dark: 'تیره',
+    backup: 'پشتیبان‌گیری', backup_hint: 'متن زیر همهٔ داده‌های شماست. آن را کپی و جایی نگه دارید؛ برای بازیابی همین‌جا بچسبانید.',
+    copy: 'کپی', copied: 'کپی شد', restore: 'بازیابی', restored: 'داده‌ها بازیابی شد', bad_backup: 'متن پشتیبان معتبر نیست.',
+    sample: 'بارگذاری داده‌های نمونه', sample_hint: 'برای دیدن امکانات، چند مورد نمونه اضافه می‌کند.', sample_done: 'داده‌های نمونه اضافه شد',
+    reset: 'پاک‌کردن همهٔ داده‌ها', reset_ask: 'همهٔ داده‌های برنامه پاک شود؟ این کار بازگشت ندارد.', reset_done: 'همه‌چیز پاک شد',
+    version: 'نسخه', developers: 'سازندگان', dev_names: 'حمید و حامد یارعلی', dev_latin: 'Hamid & Hamed Yarali',
+    about_text: 'سازمان‌دهنده زندگی برنامه‌ای آفلاین برای تقویم، عادت‌ها، خرید، کارهای خانه، اهداف، خاطرات و خانواده است. همهٔ داده‌ها فقط روی گوشی شما می‌ماند؛ برنامه اینترنت و مجوز نمی‌خواهد.',
+    font_credit: 'فونت: وزیرمتن (مجوز OFL)', private: 'آفلاین و خصوصی',
+    ask_del: 'این مورد حذف شود؟',
+    mo_sun: 'یکشنبه', wk: ['ش', 'ی', 'د', 'س', 'چ', 'پ', 'ج'],
+    mood_names: ['عالی', 'خوب', 'معمولی', 'کسل', 'غمگین'],
+    quotes: ['قدم‌های کوچک و روزانه، زندگی را عوض می‌کنند.', 'فهرست روشن، روز آرام می‌سازد.', 'از همان کاری شروع کن که جلوی توست.', 'پیشرفت حتی آهسته هم پیشرفت است.', 'روزت را برنامه‌ریزی کن و جا برای شگفتی هم بگذار.', 'یک کار را تمام کن، بعد سراغ بعدی برو.'],
+    h_water: 'نوشیدن ۸ لیوان آب', h_exercise: 'ورزش ۳۰ دقیقه', h_read: 'مطالعهٔ کتاب', h_meditate: 'مراقبهٔ روزانه'
+  },
+  en: {
+    app: 'Life Organizer', tagline: 'Plan • Organize • Achieve',
+    loading: 'Loading…',
+    home: 'Home', calendar: 'Calendar', goals: 'Goals', diary: 'Diary', more: 'More',
+    habits: 'Habits', shop: 'Shopping List', homem: 'Home Manager', family: 'Family', settings: 'Settings', about: 'About',
+    g_morning: 'Good morning', g_afternoon: 'Good afternoon', g_evening: 'Good evening', g_night: 'Good night',
+    stay: 'Stay organized, stay productive', overview: 'Today’s Overview', tasks_done: '{a} of {b} tasks completed', no_tasks: 'Nothing planned for today',
+    quick: 'Quick access', today_list: 'Today', empty_today: 'Add an event, a habit or a home task and it will show up here.',
+    add: 'Add', save: 'Save', cancel: 'Cancel', delete: 'Delete', edit: 'Edit', yes: 'Yes, delete', close: 'Close',
+    title: 'Title', note: 'Note', date: 'Date', time: 'Time', who: 'For', nobody: 'Everyone / none', required: 'Enter a title.',
+    events_on: 'Events on {d}', no_events: 'No events on this day.', add_event: 'New event', edit_event: 'Edit event', go_today: 'Today',
+    new_habit: 'New habit', edit_habit: 'Edit habit', streak: 'day streak', week: 'This week', habits_today: '{a} of {b} today', no_habits: 'No habits yet. Start with one small habit.',
+    item_ph: 'What do you need to buy?', all: 'All', groceries: 'Groceries', household: 'Household', other: 'Other', clear_done: 'Clear purchased',
+    shop_count: '{a} of {b} bought', no_items: 'The list is empty. Type your first item.',
+    my_home: 'My Sweet Home', chores: 'Home tasks', quick_actions: 'Quick add', no_chores: 'No tasks yet. Use Quick add.',
+    c_clean: 'Clean house', c_laundry: 'Laundry', c_bills: 'Pay bills', c_maint: 'Maintenance',
+    once: 'Once', daily: 'Daily', weekly: 'Weekly', monthly: 'Monthly', repeat: 'Repeat', due: 'Due', done: 'Done', added: 'Added', already: 'Already added',
+    new_chore: 'New task', edit_chore: 'Edit task',
+    my_goals: 'My Goals', goals_of: '{a} of {b} goals completed', new_goal: 'New goal', edit_goal: 'Edit goal', progress: 'Progress', deadline: 'Deadline (optional)', no_goals: 'Write down a big goal and track your progress.',
+    my_diary: 'My Diary', search: 'Search', new_entry: 'New entry', edit_entry: 'Edit entry', mood: 'Mood', write_here: 'How was your day?', no_entries: 'No entries yet.', no_match: 'Nothing found.',
+    members: 'Family members', fam_cal: 'Family Calendar', next14: 'Next 14 days', new_member: 'New member', edit_member: 'Edit member', name: 'Name', role: 'Role (e.g. Wife)', add_fam_event: 'Family event', no_fam_events: 'No family events coming up.',
+    your_name: 'Your name', language: 'Language', theme: 'Theme', t_system: 'Auto', t_light: 'Light', t_dark: 'Dark',
+    backup: 'Backup', backup_hint: 'The text below is all your data. Copy it and keep it somewhere safe; paste it here to restore.',
+    copy: 'Copy', copied: 'Copied', restore: 'Restore', restored: 'Data restored', bad_backup: 'That backup text is not valid.',
+    sample: 'Load sample data', sample_hint: 'Adds a few example items so you can explore the app.', sample_done: 'Sample data added',
+    reset: 'Erase all data', reset_ask: 'Erase all app data? This cannot be undone.', reset_done: 'Everything erased',
+    version: 'Version', developers: 'Developers', dev_names: 'Hamid & Hamed Yarali', dev_latin: 'حمید و حامد یارعلی',
+    about_text: 'Life Organizer is an offline app for your calendar, habits, shopping, home tasks, goals, diary and family. All data stays on your phone; the app needs no internet and no permissions.',
+    font_credit: 'Font: Vazirmatn (OFL license)', private: 'Offline & private',
+    ask_del: 'Delete this item?',
+    mo_sun: 'Sunday', wk: ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'],
+    mood_names: ['Great', 'Good', 'Okay', 'Low', 'Sad'],
+    quotes: ['Small steps, repeated daily, change a life.', 'A clear list makes a calm day.', 'Start with what is in front of you.', 'Progress counts, even when it is slow.', 'Plan the day, and leave room for surprise.', 'Finish one thing, then choose the next.'],
+    h_water: 'Drink 8 glasses of water', h_exercise: 'Exercise 30 minutes', h_read: 'Read a book', h_meditate: 'Meditate daily'
+  }
+};
+
+export const MONTHS = {
+  fa: ['فروردین', 'اردیبهشت', 'خرداد', 'تیر', 'مرداد', 'شهریور', 'مهر', 'آبان', 'آذر', 'دی', 'بهمن', 'اسفند'],
+  en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+};
+export const WEEKDAYS = {
+  // index = Date#getDay() (0 = Sunday)
+  fa: ['یکشنبه', 'دوشنبه', 'سه‌شنبه', 'چهارشنبه', 'پنجشنبه', 'جمعه', 'شنبه'],
+  en: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+};

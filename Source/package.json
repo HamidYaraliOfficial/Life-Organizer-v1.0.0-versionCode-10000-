@@ -1,0 +1,20 @@
+{
+  "name": "life-organizer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Life Organizer (سازمان‌دهنده زندگی) — offline Android life-planning app by Hamid & Hamed Yarali",
+  "author": "Hamid Yarali & Hamed Yarali",
+  "license": "MIT",
+  "scripts": {
+    "build:web": "node scripts/build-web.mjs",
+    "tools": "node scripts/fetch-tools.mjs",
+    "build:apk": "node scripts/build-apk.mjs",
+    "check:es": "es-check es2018 build/www/js/app.js",
+    "test": "python3 tests/e2e_test.py"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "es-check": "^7.2.1"
+  }
+}

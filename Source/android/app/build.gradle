@@ -1,0 +1,64 @@
+import groovy.json.JsonSlurper
+
+plugins {
+    id 'com.android.application'
+}
+
+// versionName comes from ../../package.json; versionCode = major*10000 + minor*100 + patch
+def pkg = new JsonSlurper().parse(file('../../package.json'))
+def (maj, min, pat) = pkg.version.tokenize('.').collect { it as int }
+
+android {
+    namespace 'com.hamidyarali.lifeorganizer'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.hamidyarali.lifeorganizer'
+        minSdk 24
+        targetSdk 34
+        versionCode maj * 10000 + min * 100 + pat
+        versionName pkg.version
+    }
+
+    // The web app is built first (npm run build:web) into ../../build/www
+    sourceSets.main.assets.srcDirs = ['../../build']
+
+    signingConfigs {
+        release {
+            // Release signing is REQUIRED. No fallback to the debug key (Cafe Bazaar rejects it).
+            def props = new Properties()
+            def pf = rootProject.file('keystore.properties')
+            if (pf.exists()) pf.withInputStream { props.load(it) }
+            def storePath = System.getenv('ANDROID_KEYSTORE_PATH') ?: props['storeFile']
+            if (storePath) {
+                storeFile file(storePath)
+                storePassword System.getenv('ANDROID_KEYSTORE_PASSWORD') ?: props['storePassword']
+                keyAlias System.getenv('ANDROID_KEY_ALIAS') ?: props['keyAlias']
+                keyPassword System.getenv('ANDROID_KEY_PASSWORD') ?: props['keyPassword']
+                enableV1Signing true
+                enableV2Signing true
+                enableV3Signing true
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            debuggable false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+// Refuse to build a release without a real keystore.
+gradle.taskGraph.whenReady { graph ->
+    if (graph.allTasks.any { it.name.toLowerCase().contains('release') } && !android.signingConfigs.release.storeFile) {
+        throw new GradleException('No release keystore configured. Create android/keystore.properties or set ANDROID_KEYSTORE_PATH (see docs).')
+    }
+}
