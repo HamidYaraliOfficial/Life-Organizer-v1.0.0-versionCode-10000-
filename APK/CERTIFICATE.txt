@@ -1,0 +1,25 @@
+Signer #1:
+
+Certificate #1:
+Owner: CN=Hamid Yarali, OU=Life Organizer, O=Hamid Yarali
+Issuer: CN=Hamid Yarali, OU=Life Organizer, O=Hamid Yarali
+Serial number: abf497973cbe2de8
+Valid from: Sat Dec 19 18:18:04 UTC 2026 until: Tue Jan 30 18:18:04 UTC 2057
+Certificate fingerprints:
+	 SHA1: A1:AE:6A:AD:A9:57:A4:1D:C9:CC:04:F0:CF:CB:71:95:28:9D:A8:6F
+	 SHA256: A5:C9:F5:0C:7D:89:7A:52:8A:51:2B:23:1F:71:F6:B1:A1:48:CE:FE:06:45:96:EE:CB:55:C3:8C:EA:80:45:12
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 4096-bit RSA key
+Version: 3
+
+Extensions: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: 6C 11 18 D3 BD D2 53 4B   66 3B 2E 9E 74 EA B8 1E  l.....SKf;..t...
+0010: E1 F9 6C 36                                        ..l6
+]
+]
+
+
